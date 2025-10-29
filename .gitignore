@@ -1,0 +1,30 @@
+# Xcode
+*.xcworkspace
+*.xcuserdata
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcscmblueprint
+
+# Pods
+Pods/
+Podfile.lock
+
+# Carthage (if used)
+Carthage/Build/
+
+# Derived Data
+DerivedData/
+
+# Swift Package Manager
+.build/
+Package.resolved
+
+# Xcode project backup files
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# macOS files
+.DS_Store
