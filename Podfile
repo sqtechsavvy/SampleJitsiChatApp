@@ -1,0 +1,7 @@
+platform :ios, '13.0'
+use_frameworks!
+use_modular_headers!
+
+target 'SampleJitsiChatApp' do
+  pod 'JitsiMeetSDK'
+end
